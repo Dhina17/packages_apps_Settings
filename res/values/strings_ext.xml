@@ -388,4 +388,7 @@ For compatibility, this app can still see clipboard metadata, such as whether an
     <string name="app_clipboard_read_shared_uid_warning">"The clipboard access setting, blocked access message setting, and temporary Paste access are shared among these apps:
 %1$s"</string>
 
+    <string name="app_block_front_camera_title">Block front camera access</string>
+    <string name="app_block_front_camera_summary">Even if the Camera permission is allowed</string>
+
 </resources>
